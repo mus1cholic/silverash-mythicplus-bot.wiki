@@ -16,7 +16,7 @@ Note that most of these commands are still under development
 
 ## leaderboard command (automatically updates through ioincrease)
 
-`<filter>` is leaderboards filter type: score (default), best_key, best_dungeon, total_timed, total_timed2-5, total_timed 6-9, total_timed10-14, total_timed15-19, total_timed20-24
+`<filter>` is leaderboards filter type: `score` (default), `best_key`, `best_dungeon`, `total_timed`, `total_timed2-5`, `total_timed6-9`, `total_timed10-14`, `total_timed15-19`, `total_timed20-24`
 
 `*leaderboards show <filter>`
 
