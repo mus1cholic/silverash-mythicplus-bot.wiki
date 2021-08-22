@@ -4,7 +4,7 @@ Note that most of these commands are still under development
 
 ## Individual Commands
 
-<character> is in format us/stormrage/character_name
+`<character`> is in format us/stormrage/character_name
 
 *score <character>
 
